@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canteen Billing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🍽 Canteen Menu</h1>
+
+        <div class="menu-item">
+            <label>Tea (₹15)</label>
+            <input type="number" id="tea" min="0" value="0">
+        </div>
+
+        <div class="menu-item">
+            <label>Biscuit (₹10)</label>
+            <input type="number" id="biscuit" min="0" value="0">
+        </div>
+
+        <div class="menu-item">
+            <label>Samosa (₹20)</label>
+            <input type="number" id="samosa" min="0" value="0">
+        </div>
+
+        <div class="menu-item">
+            <label>Idli (₹30)</label>
+            <input type="number" id="idli" min="0" value="0">
+        </div>
+
+        <div class="menu-item">
+            <label>Dosa (₹40)</label>
+            <input type="number" id="dosa" min="0" value="0">
+        </div>
+
+        <div class="menu-item">
+            <label>Lunch (₹100)</label>
+            <input type="number" id="lunch" min="0" value="0">
+        </div>
+
+        <div class="menu-item">
+            <label>Coffee (₹20)</label>
+            <input type="number" id="coffee" min="0" value="0">
+        </div>
+
+        <button onclick="calculateBill()">Generate Bill</button>
+
+        <div id="bill"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
